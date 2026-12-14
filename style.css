@@ -1,0 +1,20 @@
+:root{--ink:#18372c;--muted:#66736b;--cream:#fffaf7}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#26332c;background:var(--cream);line-height:1.6}
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:14px 6%;background:#fff;box-shadow:0 2px 16px #26332c12;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Georgia,serif;font-size:24px;font-weight:bold}
+.brand img{width:48px;height:48px;object-fit:cover;border-radius:50%}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:3px}
+.navigation{display:flex;gap:24px}.navigation a{color:var(--ink);text-decoration:none;font-size:14px}.navigation a:hover,.navigation a[aria-current=page]{color:#bb7184}
+.menu-toggle{display:none;border:0;background:none;font-size:26px;color:var(--ink)}
+main{min-height:65vh}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:70px 8%;background:linear-gradient(120deg,#fff7f5,#f7e8e9)}
+.hero-copy{max-width:560px}.eyebrow{letter-spacing:3px;color:#ae7481;font-size:12px;font-weight:bold}
+h1{font:clamp(38px,5vw,64px)/1.12 Georgia,serif;color:var(--ink);margin:12px 0 20px}h1 span{color:#b66f83}
+.hero-copy>p:not(.eyebrow),.page-intro>p{color:var(--muted);font-size:17px;max-width:650px}
+.hero-logo{width:min(100%,480px);max-height:520px;object-fit:cover;border-radius:48% 48% 12px 12px;box-shadow:0 18px 45px #50333a18}
+.button{display:inline-block;margin-top:18px;padding:13px 24px;border-radius:30px;background:var(--ink);color:white;text-decoration:none}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:55px 8%}
+.feature-grid article{padding:28px;background:white;border:1px solid #f0e5e2;border-radius:16px;box-shadow:0 8px 24px #26332c08}
+.feature-grid h2{font:26px Georgia,serif;color:var(--ink);margin-top:0}.feature-grid p{color:var(--muted)}
+.page-intro{text-align:center;padding:75px 8% 45px}.page-intro>p{margin:12px auto}.page-intro h1{font-size:clamp(36px,5vw,56px)}
+.gallery{max-width:600px;margin:0 auto 60px;padding:0 20px}.gallery img{width:100%;border-radius:18px}
+.small-note{font-size:13px!important}footer{text-align:center;padding:35px 20px;background:#18372c;color:white}footer p{color:#e8dfe1}footer small{color:#d5c9cb}
+@media(max-width:760px){.site-header{padding:12px 5%}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:75px;left:0;right:0;background:#fff;padding:18px 6%;flex-direction:column;gap:12px}.navigation.open{display:flex}.hero{grid-template-columns:1fr;padding:48px 7%;text-align:center}.hero-logo{margin:auto;max-height:380px}.feature-grid{grid-template-columns:1fr;padding:35px 7%}.page-intro{padding:55px 7% 30px}}
